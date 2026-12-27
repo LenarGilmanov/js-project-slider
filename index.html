@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Completed projects | Interior renovation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400&amp;family=Yeseva+One&amp;display=swap" media="print" onload="this.media='all'">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="projects" aria-labelledby="projects-title" aria-roledescription="carousel">
+      <header class="projects__intro">
+        <h1 class="projects__title" id="projects-title">Completed<br>projects</h1>
+        <p class="projects__description">
+          Only a small part of the work performed by our company is presented on the site.
+          In 14 years in the construction market, we have made more than 1,000 families happy.
+        </p>
+      </header>
+
+      <nav class="projects__links" aria-label="Choose a project"></nav>
+
+      <div class="projects__gallery"></div>
+
+      <dl class="projects__facts" aria-live="polite" aria-atomic="true">
+        <div>
+          <dt>City:</dt>
+          <dd id="project-city"></dd>
+        </div>
+        <div>
+          <dt>Apartment area:</dt>
+          <dd id="project-area"></dd>
+        </div>
+        <div>
+          <dt>Repair time:</dt>
+          <dd id="project-time"></dd>
+        </div>
+        <div>
+          <dt>Repair cost:</dt>
+          <dd id="project-cost"></dd>
+        </div>
+      </dl>
+
+      <div class="projects__controls">
+        <button class="projects__arrow" type="button" aria-label="Previous project" id="previous">
+          <img src="images/arrow-left.svg" width="42" height="14" alt="">
+        </button>
+        <div class="projects__dots"></div>
+        <button class="projects__arrow" type="button" aria-label="Next project" id="next">
+          <img src="images/arrow-right.svg" width="42" height="14" alt="">
+        </button>
+      </div>
+      <noscript>Enable JavaScript to view these projects.</noscript>
+    </section>
+  </main>
+</body>
+</html>
